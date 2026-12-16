@@ -1,0 +1,45 @@
+# Gradle and IDE output
+.gradle/
+.kotlin/
+**/build/
+.idea/
+*.iml
+local.properties
+
+# Local UI and emulator testing artifacts
+/.axiomcode/
+/.infraops-emulator-tmp/
+/.io-workbench/
+/.playwright-mcp/
+
+# Separate reference checkout, not part of the InfraOps app
+/docs/unipanel/
+
+# APK-unpacked files that were placed at the project root during local inspection
+/AndroidManifest.xml
+/annotations.zip
+/app_bundle_dependencies_metadata.proto
+/assets/
+/baseline-prof.txt
+/classes*.dex
+/classes.jar
+/com/
+/cxx_*.proto
+/DebugProbesKt.bin
+/inspector.jar
+/lint.jar
+/kotlin/
+/kotlin-tooling-metadata.json
+/lib/
+/META-INF/
+/NOTICE
+/okhttp3/
+/proguard.txt
+/public.txt
+/R.txt
+/res/
+/resources.arsc
+/version_control_metadata.proto
+
+# OS files
+.DS_Store
